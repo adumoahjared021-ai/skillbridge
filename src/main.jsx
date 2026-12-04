@@ -11,3 +11,12 @@ createRoot(document.getElementById('root')).render(
     </StoreProvider>
   </React.StrictMode>,
 )
+
+let refreshing = false
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (refreshing) return
+    refreshing = true
+    window.location.reload()
+  })
+}

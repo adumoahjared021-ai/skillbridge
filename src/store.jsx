@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useReducer, useState } from 'reac
 import { seedState } from './data'
 import { DAY } from './utils'
 
-const KEY = 'skillbridge-v1'
+const KEY = 'skillbridge-v2'
 const Ctx = createContext(null)
 
 function withTask(state, taskId, fn) {
