@@ -15,11 +15,11 @@ export default defineConfig({
         theme_color: '#0d6b52',
         background_color: '#f3f6f2',
         display: 'standalone',
-        start_url: '/#/feed',
-        scope: '/',
+        start_url: './#/feed',
+        scope: './',
         icons: [
           {
-            src: '/icons/icon-1024.png',
+            src: 'icons/icon-1024.png',
             sizes: '1024x1024',
             type: 'image/png',
             purpose: 'any',
@@ -28,7 +28,6 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'],
-        navigateFallback: '/index.html',
       },
       devOptions: { enabled: true },
     }),
